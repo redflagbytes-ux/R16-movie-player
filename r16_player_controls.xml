@@ -1,0 +1,7 @@
+<androidx.media3.ui.DefaultTimeBar xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@id/exo_progress"
+    android:layout_width="match_parent"
+    android:layout_height="26dp"
+    android:layout_gravity="bottom"
+    android:paddingStart="12dp"
+    android:paddingEnd="12dp"/>

@@ -1,0 +1,117 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#09090D"
+    android:fillViewport="true">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="R16 MOVIE"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="23sp"
+            android:letterSpacing="0.08"
+            android:paddingStart="4dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="12dp"/>
+
+        <androidx.media3.ui.PlayerView
+            android:id="@+id/playerView"
+            android:layout_width="match_parent"
+            android:layout_height="230dp"
+            android:background="#000000"
+            app:use_controller="true"
+            app:show_buffering="when_playing"
+            app:resize_mode="fit"
+            app:controller_layout_id="@layout/r16_player_controls"/>
+
+        <TextView
+            android:id="@+id/fileName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Choose a video or audio file"
+            android:textColor="#FFFFFF"
+            android:textSize="14sp"
+            android:padding="10dp"
+            android:maxLines="2"/>
+
+        <Button
+            android:id="@+id/openButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="OPEN FILE"/>
+
+        <Button
+            android:id="@+id/urlButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="PLAY NETWORK URL"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button
+                android:id="@+id/audioOnlyButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="AUDIO ONLY"/>
+            <Button
+                android:id="@+id/videoButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="SHOW VIDEO"/>
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+            <Button
+                android:id="@+id/speedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="SPEED 1.0x"/>
+            <Button
+                android:id="@+id/fitButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="FIT MODE"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/sleepButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SLEEP TIMER: OFF"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="VIDEO INFORMATION"
+            android:textColor="#B69CFF"
+            android:textStyle="bold"
+            android:paddingStart="8dp"
+            android:paddingTop="12dp"/>
+
+        <TextView
+            android:id="@+id/videoInfo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Resolution, codec, frame rate and bitrate appear here when available."
+            android:textColor="#D8D8E0"
+            android:textSize="13sp"
+            android:padding="10dp"/>
+    </LinearLayout>
+</ScrollView>
