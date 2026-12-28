@@ -23,10 +23,9 @@ jobs:
         with:
           gradle-version: "8.7"
 
-      - name: Install Android SDK packages
-        run: |
-          yes | sdkmanager --licenses
-          sdkmanager "platform-tools" "platforms;android-34" "build-tools;34.0.0"
+      - uses: android-actions/setup-android@v3
+        with:
+          packages: "platform-tools platforms;android-34 build-tools;34.0.0"
 
       - name: Extract uploaded Android project
         run: unzip -q R16Movie-v6.zip -d android-project
