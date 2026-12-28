@@ -46,10 +46,13 @@ No source code from these projects is copied into this starter. See their projec
 - Detailed hardware decoder name, HDR metadata and dropped-frame telemetry.
 
 ## Build
-1. Open this folder in Android Studio.
-2. Use JDK 17.
-3. Let Gradle sync.
+1. Extract `R16Movie-v6.zip`.
+2. Open the extracted project folder in Android Studio.
+3. Use JDK 17 and let Gradle sync.
 4. Build > Build Bundle(s) / APK(s) > Build APK(s).
+
+## Download the Android app
+The GitHub Actions workflow builds the Android project in `R16Movie-v6.zip` when changes are pushed to `main` or `master`, or when manually started from the Actions tab. Open a successful **Build R16 MOVIE APK** run and download the `R16-MOVIE-v6-apks` artifact. It contains ABI-specific APKs; install the APK matching your device architecture.
 
 ## License
 This starter project is provided under Apache-2.0. Third-party dependencies retain their own licenses.
